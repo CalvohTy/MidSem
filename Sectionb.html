@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opportunity Board SID4 0583</title>
+  <link rel="stylesheet" href="sectionb.css">
+</head>
+<body>
+  <header>
+    <h1>Opportunity Board SID4</h1>
+    <span id="savedCount" aria-live="polite">Saved: 0</span>
+    <nav aria-label="Filter opportunities">
+      <fieldset>
+        <legend>Filters</legend>
+        <label><input type="radio" name="filter" value="all" checked> All</label>
+        <label><input type="radio" name="filter" value="internship"> Internships</label>
+        <label><input type="radio" name="filter" value="scholarship"> Scholarships</label>
+      </fieldset>
+    </nav>
+  </header>
+
+  <main class="main-grid">
+    <section id="available" aria-labelledby="availableHeading">
+      <h2 id="availableHeading">Available Opportunities</h2>
+      <form id="addForm">
+        <label for="titleInput">Add opportunity:</label>
+        <input type="text" id="titleInput" placeholder="Enter title">
+        <button type="submit">Add</button>
+        <p id="errorMsg" class="error" aria-live="assertive"></p>
+      </form>
+      <ul id="availableList" class="card-list"></ul>
+    </section>
+
+    <section id="saved" aria-labelledby="savedHeading">
+      <h2 id="savedHeading">Saved Opportunities</h2>
+      <ul id="savedList" class="card-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Student Projects</p>
+  </footer>
+
+  <script src="sectionb.js"></script>
+</body>
+</html>
